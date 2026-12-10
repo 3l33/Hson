@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071522">
+<meta name="description" content="HUSSEIN — مطور ومبرمج عراقي. الهوية الرقمية الشخصية.">
+<title>HUSSEIN | Digital Identity</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#06111d;--fg:#edfaff;--muted:#9bb4c4;--a:#42cfff;--b:#6c9dff;--glass:rgba(255,255,255,.085);--line:rgba(190,231,255,.19);--shadow:0 24px 80px rgba(0,0,0,.32);color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font-family:Alexandria,system-ui,sans-serif;overflow-x:hidden}
+body.light{--bg:#eaf5fb;--fg:#092033;--muted:#526d7d;--glass:rgba(255,255,255,.54);--line:rgba(40,111,145,.18);--shadow:0 24px 80px rgba(33,93,120,.14);color-scheme:light}
+#aurora{position:fixed;inset:-25%;z-index:-3;background:radial-gradient(ellipse at 20% 25%,rgba(0,190,255,.23),transparent 38%),radial-gradient(ellipse at 75% 40%,rgba(70,115,255,.22),transparent 37%),radial-gradient(ellipse at 50% 85%,rgba(0,220,200,.12),transparent 35%);filter:blur(35px);animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(5%,3%) scale(1.12);filter:blur(52px) hue-rotate(22deg)}}
+.noise{position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E")}
+.wrap{width:min(1100px,calc(100% - 34px));margin:auto}.glass{background:var(--glass);border:1px solid var(--line);box-shadow:var(--shadow);backdrop-filter:blur(28px) saturate(160%);-webkit-backdrop-filter:blur(28px) saturate(160%);border-radius:26px}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:3px;font-size:18px}.brand span{color:var(--a)}.navright{display:flex;gap:10px;align-items:center}
+button,.pill{font:inherit;color:var(--fg);border:1px solid var(--line);background:var(--glass);border-radius:999px;padding:10px 15px;cursor:pointer;transition:.25s}button:hover,.pill:hover{transform:translateY(-2px);border-color:var(--a);box-shadow:0 0 25px #36cfff22}
+.hero{min-height:680px;display:grid;grid-template-columns:1fr .9fr;align-items:center;gap:55px;padding:50px 0 80px}
+.eyebrow{color:var(--a);font-size:12px;letter-spacing:2px;font-weight:700}.hero h1{font-size:clamp(48px,8vw,94px);line-height:1.08;margin:18px 0 12px;letter-spacing:1px}.hero h1 span{background:linear-gradient(100deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}.nickname{color:var(--muted);font-size:14px;letter-spacing:4px}.intro{font-size:17px;color:var(--muted);line-height:2;margin:24px 0 28px}.actions{display:flex;gap:12px;flex-wrap:wrap}.primary{background:linear-gradient(110deg,#18bce9,#547bff);border:0;color:#041522;font-weight:800;padding:13px 22px}.portrait-wrap{position:relative;display:grid;place-items:center;min-height:440px}.orbit{position:absolute;width:min(390px,85vw);aspect-ratio:1;border-radius:50%;border:1px solid #64d9ff55;box-shadow:0 0 80px #19bde922,inset 0 0 50px #19bde911;animation:spin 28s linear infinite}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #64d9ff33;border-radius:50%;inset:22px;transform:rotateX(65deg)}.orbit:after{inset:48px;transform:rotateY(65deg)}@keyframes spin{to{transform:rotate(360deg)}}
+.portrait{width:min(310px,72vw);aspect-ratio: .82;object-fit:cover;border-radius:44% 44% 28px 28px;border:1px solid #a4eaff66;background:linear-gradient(145deg,#16445c,#101c38);box-shadow:0 25px 90px #00bfff30;position:relative;z-index:1}.photo-placeholder{display:grid;place-items:center;color:#b9eaff;font-size:13px;text-align:center;line-height:2;padding:30px}
+.section{padding:48px 0}.section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:22px}.section h2{font-size:clamp(25px,4vw,38px);margin:8px 0}.section-head p{color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.info{padding:23px;min-height:130px}.info small{color:var(--muted)}.info strong{display:block;margin-top:13px;font-size:16px;line-height:1.8}.socials{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.social{padding:18px 20px;display:flex;align-items:center;justify-content:space-between;text-decoration:none;color:var(--fg);font-weight:600}.social b{font-size:13px;color:var(--a)}.social span{font-size:14px}
+.bio{padding:28px;line-height:2.1;color:var(--muted)}.tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:17px}.tag{padding:9px 13px;border:1px solid var(--line);border-radius:99px;font-size:12px;color:var(--a)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.gallery div{aspect-ratio:1.15;border-radius:22px;border:1px dashed var(--line);background:linear-gradient(140deg,#1b587244,#182c4a55);display:grid;place-items:center;color:var(--muted);font-size:12px;text-align:center;padding:12px;overflow:hidden}.gallery img{width:100%;height:100%;object-fit:cover}
+.qrrow{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:25px}.qrrow p{color:var(--muted);line-height:2;font-size:13px}#qrcode{background:white;padding:10px;border-radius:14px;min-width:140px;min-height:140px;display:grid;place-items:center}
+footer{text-align:center;color:var(--muted);padding:50px 0 35px;font-size:12px}.topbtn{position:fixed;bottom:18px;left:18px;z-index:5}
+#introScreen{position:fixed;inset:0;z-index:20;background:#06111d;display:grid;place-items:center;transition:opacity .8s,visibility .8s}#introScreen.hide{opacity:0;visibility:hidden}.introinner{text-align:center}.introinner strong{font-size:clamp(40px,9vw,80px);letter-spacing:7px;background:linear-gradient(90deg,#5ce1ff,#688cff);background-clip:text;color:transparent}.introinner p{color:#9bb4c4;letter-spacing:4px;font-size:11px}
+#adminPanel{position:fixed;inset:0;z-index:30;background:#020b13cc;display:none;place-items:center;padding:16px}#adminPanel.open{display:grid}.adminbox{width:min(560px,100%);max-height:90vh;overflow:auto;padding:22px;background:#0b1c2b;color:#eafaff;border:1px solid #ffffff30;border-radius:24px}.adminbox h3{margin-top:0}.adminbox label{display:block;font-size:12px;color:#9bb4c4;margin:12px 0 5px}.adminbox input,.adminbox textarea{width:100%;padding:11px;border-radius:12px;border:1px solid #ffffff30;background:#ffffff0d;color:white;font:inherit}.admin-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:8px;text-align:center;padding-top:40px;min-height:auto}.hero-copy{order:2}.portrait-wrap{order:1;min-height:350px}.portrait{width:230px}.orbit{width:290px}.actions{justify-content:center}.grid{grid-template-columns:repeat(2,1fr)}.socials{grid-template-columns:repeat(2,1fr)}.section-head{display:block}.qrrow{flex-direction:column;text-align:center}.gallery{grid-template-columns:repeat(2,1fr)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="aurora"></div><div class="noise"></div>
+<div id="introScreen"><div class="introinner"><strong>HUSSEIN</strong><p>DIGITAL IDENTITY · 14.04</p></div></div>
+<div class="wrap">
+<nav><div class="brand">HUSSEIN<span>.</span></div><div class="navright"><button id="themeBtn" aria-label="تغيير المظهر">◐</button><button id="adminBtn">إدارة</button></div></nav>
+<main>
+<section class="hero">
+ <div class="hero-copy"><div class="eyebrow">WELCOME TO MY DIGITAL SPACE</div><h1>HELLO,<br>I'M <span id="nameText">HUSSEIN</span></h1><div class="nickname" id="nickText">14.04</div><p class="intro" id="taglineText">مطور ومبرمج عراقي — أصنع، أتعلم، وأستكشف.</p><div class="actions"><a class="pill primary" href="#social">اكتشف حساباتي ↙</a><a class="pill" href="#about">تعرف عليّ</a></div></div>
+ <div class="portrait-wrap"><div class="orbit"></div><div class="portrait photo-placeholder" id="portraitBox">صورتك الشخصية<br>أضف ملف photo.jpg إلى مجلد الموقع</div></div>
+</section>
+<section class="section" id="about"><div class="section-head"><div><div class="eyebrow">ABOUT ME</div><h2>من أنا؟</h2></div><p>قليل من التفاصيل، والكثير من الفضول.</p></div><div class="grid">
+ <div class="glass info"><small>الموقع</small><strong id="cityText">البصرة، العراق</strong></div>
+ <div class="glass info"><small>الدراسة</small><strong id="studyText">جامعة البصرة · كلية العلوم · قسم التحليلات المرضية</strong></div>
+ <div class="glass info"><small>المرحلة</small><strong id="stageText">المرحلة الأولى</strong></div>
+ <div class="glass info"><small>الميلاد</small><strong>2008</strong></div>
+ <div class="glass info"><small>الهوية</small><strong>مطور ومبرمج عراقي</strong></div>
+ <div class="glass info"><small>الاهتمامات</small><strong>تصميم · برمجة · إلكترونيات</strong></div>
+ </div></section>
+<section class="section"><div class="section-head"><div><div class="eyebrow">MY INTERESTS</div><h2>ما أحب استكشفه</h2></div></div><div class="glass bio" id="bioText">التصميم، البرمجة، الهندسة، الإلكترونيات والاستكشاف.<div class="tags"><span class="tag">DESIGN</span><span class="tag">DEVELOPMENT</span><span class="tag">ENGINEERING</span><span class="tag">ELECTRONICS</span></div></div></section>
+<section class="section" id="social"><div class="section-head"><div><div class="eyebrow">FIND ME ONLINE</div><h2>حساباتي الاجتماعية</h2></div><p>خلّينا نبقى على تواصل.</p></div><div class="socials" id="socialList"></div></section>
+<section class="section"><div class="section-head"><div><div class="eyebrow">MOMENTS</div><h2>معرض الصور</h2></div><p>مساحة لصورك وذكرياتك.</p></div><div class="gallery" id="gallery"><div>صورة 01<br>أضف gallery-1.jpg</div><div>صورة 02<br>أضف gallery-2.jpg</div><div>صورة 03<br>أضف gallery-3.jpg</div></div></section>
+<section class="section"><div class="section-head"><div><div class="eyebrow">SCAN & CONNECT</div><h2>امسح وادخل عالمي</h2></div></div><div class="glass qrrow"><div><h3>هويتي الرقمية بلمسة</h3><p>امسح رمز QR أو قرّب بطاقة NFC لفتح هذه الصفحة.<br>بعد النشر، اكتب رابط الموقع نفسه على البطاقة.</p></div><div id="qrcode">QR يظهر بعد النشر</div></div></section>
+</main>
+<footer>MADE WITH CURIOSITY · HUSSEIN 14.04</footer>
+</div>
+<button class="topbtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<div id="adminPanel"><div class="adminbox"><h3>لوحة تخصيص الموقع</h3><p style="font-size:12px;color:#9bb4c4;line-height:1.8">هذه النسخة تحفظ التعديلات على هذا المتصفح فقط. لن تظهر للزوار الآخرين تلقائياً؛ لنشر التعديلات للجميع يلزم تحديث ملفات الموقع أو ربط نظام إدارة محتوى آمن.</p>
+<label>الاسم</label><input id="eName"><label>اللقب</label><input id="eNick"><label>العبارة التعريفية</label><input id="eTag"><label>المحافظة</label><input id="eCity"><label>الدراسة</label><input id="eStudy"><label>المرحلة</label><input id="eStage"><label>نبذة</label><textarea id="eBio" rows="3"></textarea>
+<label>روابط الحسابات — كل سطر: الاسم | الرابط</label><textarea id="eSocial" rows="6"></textarea>
+<div class="admin-actions"><button class="primary" id="saveAdmin">حفظ على هذا الجهاز</button><button id="closeAdmin">إغلاق</button><button id="resetAdmin">إعادة الافتراضي</button></div></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+const defaults={name:"HUSSEIN",nick:"14.04",tag:"مطور ومبرمج عراقي — أصنع، أتعلم، وأستكشف.",city:"البصرة، العراق",study:"جامعة البصرة · كلية العلوم · قسم التحليلات المرضية",stage:"المرحلة الأولى",bio:"التصميم، البرمجة، الهندسة، الإلكترونيات والاستكشاف.",socials:[["Instagram","#"],["TikTok","#"],["Telegram","#"],["Snapchat","#"],["Facebook","#"],["YouTube","#"]]};
+let data={...defaults};
+try{data={...data,...JSON.parse(localStorage.getItem("hussein-profile")||"{}")}}catch(e){}
+function render(){
+ document.getElementById("nameText").textContent=data.name;document.getElementById("nickText").textContent=data.nick;document.getElementById("taglineText").textContent=data.tag;document.getElementById("cityText").textContent=data.city;document.getElementById("studyText").textContent=data.study;document.getElementById("stageText").textContent=data.stage;document.getElementById("bioText").firstChild.textContent=data.bio;
+ document.getElementById("socialList").innerHTML=data.socials.map(([n,u])=>`<a class="glass social" href="${safeUrl(u)}" target="_blank" rel="noopener noreferrer"><span>${escapeHtml(n)}</span><b>↗</b></a>`).join("");
+}
+function safeUrl(u){try{let x=new URL(u);return ["https:","http:"].includes(x.protocol)?x.href:"#"}catch(e){return "#"}}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+render();
+const photo=new Image();photo.src="photo.jpg";photo.onload=()=>{let box=document.getElementById("portraitBox");box.className="portrait";box.innerHTML="";box.appendChild(photo);photo.className="portrait"};
+document.getElementById("themeBtn").onclick=()=>{document.body.classList.toggle("light");localStorage.setItem("hussein-light",document.body.classList.contains("light")?"1":"0")};
+if(localStorage.getItem("hussein-light")==="1")document.body.classList.add("light");
+setTimeout(()=>document.getElementById("introScreen").classList.add("hide"),1900);
+document.getElementById("adminBtn").onclick=()=>{let p=document.getElementById("adminPanel");p.classList.add("open");document.getElementById("eName").value=data.name;document.getElementById("eNick").value=data.nick;document.getElementById("eTag").value=data.tag;document.getElementById("eCity").value=data.city;document.getElementById("eStudy").value=data.study;document.getElementById("eStage").value=data.stage;document.getElementById("eBio").value=data.bio;document.getElementById("eSocial").value=data.socials.map(x=>x.join(" | ")).join("\n")};
+document.getElementById("closeAdmin").onclick=()=>document.getElementById("adminPanel").classList.remove("open");
+document.getElementById("saveAdmin").onclick=()=>{data={name:eName.value,nick:eNick.value,tag:eTag.value,city:eCity.value,study:eStudy.value,stage:eStage.value,bio:eBio.value,socials:eSocial.value.split("\n").map(x=>x.split("|").map(y=>y.trim())).filter(x=>x[0])};localStorage.setItem("hussein-profile",JSON.stringify(data));render();document.getElementById("adminPanel").classList.remove("open")};
+document.getElementById("resetAdmin").onclick=()=>{localStorage.removeItem("hussein-profile");data={...defaults};render();document.getElementById("adminPanel").classList.remove("open")};
+document.addEventListener("pointermove",e=>{if(matchMedia("(pointer:fine)").matches){document.documentElement.style.setProperty("--mx",e.clientX+"px");document.documentElement.style.setProperty("--my",e.clientY+"px")}});
+document.addEventListener("click",()=>{try{let c=new (window.AudioContext||window.webkitAudioContext)(),o=c.createOscillator(),g=c.createGain();o.connect(g);g.connect(c.destination);o.frequency.value=660;g.gain.setValueAtTime(.018,c.currentTime);g.gain.exponentialRampToValueAtTime(.0001,c.currentTime+.045);o.start();o.stop(c.currentTime+.05);o.onended=()=>c.close()}catch(e){}},{once:true});
+function makeQR(){let q=document.getElementById("qrcode");q.innerHTML="";if(location.protocol.startsWith("http"))new QRCode(q,{text:location.href.split("#")[0],width:120,height:120,colorDark:"#071522",colorLight:"#ffffff"});else q.textContent="سيظهر بعد رفع الموقع";}
+makeQR();
+</script>
+</body></html>
